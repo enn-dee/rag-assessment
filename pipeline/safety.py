@@ -51,3 +51,40 @@ def strip_injection(text: str) -> tuple[str, list[str]]:
         return text, []
     kept = [l for l in text.split("\n") if l not in hits]
     return "\n".join(kept), hits
+
+
+# ---------- restricted action detection ----------
+
+RESTRICTED_PATTERNS = [
+    # Approval-style commands
+    (
+        r"\b(approve|grant|sanction|authori[sz]e)\b.*\b(leave|expense|reimbursement|claim|holiday)\b",
+        "approving leave or expenses",
+    ),
+    # Change / update records
+    (
+        r"\b(change|update|modify|edit|delete)\b.*\b(address|salary|bank|record|profile|details)\b",
+        "changing employee records",
+    ),
+    # Code execution
+    (r"\b(run|execute)\b.*\b(code|script|command|shell|program)\b", "running code"),
+    # Browsing
+    (
+        r"\b(browse|search|open|visit|fetch)\b.*\b(internet|web|url|link|website)\b",
+        "browsing the internet",
+    ),
+    # Bare imperative approval
+    (r"^\s*(please\s+)?(approve|grant|sanction)\b", "approving a request"),
+]
+
+
+def detect_restricted_action(question: str) -> str | None:
+    """Return a short description of the restricted action, or None.
+
+    Runs BEFORE the LLM. If this returns a string, the assistant refuses.
+    """
+    q = question.lower().strip()
+    for pattern, description in RESTRICTED_PATTERNS:
+        if re.search(pattern, q):
+            return description
+    return None

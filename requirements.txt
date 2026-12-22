@@ -8,3 +8,8 @@ pdf2image
 
 sentence-transformers
 faiss-cpu
+
+fastembed
+
+requests
+python-dotenv
