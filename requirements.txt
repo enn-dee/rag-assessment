@@ -5,3 +5,6 @@ python-dateutil
 
 pytesseract
 pdf2image
+
+sentence-transformers
+faiss-cpu

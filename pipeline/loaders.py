@@ -51,7 +51,7 @@ def load_pdf(path: Path) -> dict:
 def load_docx(path: Path) -> dict:
     doc = Document(str(path))
     # Paragraphs only. Tables in this dataset are small; ignoring them for now.
-    text = "\n".join(p.text for p in doc.paragraphs)
+    text = "\n\n".join(p.text for p in doc.paragraphs)
     return {"file": path.name, "pages": [{"page": 1, "text": text}]}
 
 

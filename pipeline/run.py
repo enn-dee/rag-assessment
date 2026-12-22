@@ -1,50 +1,56 @@
+import json
 from pathlib import Path
 
+from pipeline.chunk import chunk_document
 from pipeline.clean import clean_tickets
 from pipeline.loaders import load_any, process_document
 
 DATA = Path("data")
+OUT = Path("build")
+OUT.mkdir(exist_ok=True)
 
 # --- tickets ---
 raw = load_any(DATA / "past_tickets.csv")["df"]
-print(f"tickets rows before: {len(raw)}")
-
 clean = clean_tickets(raw)
-print(f"tickets rows after : {len(clean)}")
-
-# Show what PII masking caught
-masked = (
-    raw[raw["question"] != clean.loc[raw.index, "question"]]
-    if len(raw) == len(clean)
-    else None
+clean.to_csv(OUT / "tickets_clean.csv", index=False)
+pii_count = (
+    clean["question"].str.contains(r"\[EMAIL\]|\[PHONE\]|\[EMP_ID\]", regex=True).sum()
 )
-print("\nRows where question changed due to masking:")
-for i, row in clean.iterrows():
-    if (
-        "[EMAIL]" in row["question"]
-        or "[PHONE]" in row["question"]
-        or "[EMP_ID]" in row["question"]
-    ):
-        print(f"  {row['ticket_id']}: {row['question']}")
+print(f"tickets: {len(raw)} → {len(clean)} rows, {pii_count} PII-masked")
 
-print("\nStatus values after cleaning:")
-print(clean["status"].value_counts().to_string())
+# --- documents → chunks ---
+all_chunks, blocked_log, per_file = [], [], {}
 
-print("\nDate samples:")
-print(clean["created_date"].head(8).to_string())
-
-
-DATA = Path("data")
-
-# --- documents: load, clean, report ---
 for path in sorted(DATA.iterdir()):
     if path.suffix.lower() not in {".pdf", ".docx", ".txt"}:
         continue
     doc = process_document(path)
-    print(
-        f"{doc['file']:35s} trust={doc['trust']:11s} "
-        f"pages={len(doc['pages'])} "
-        f"blocked={len(doc['blocked_content'])}"
-    )
-    for line in doc["blocked_content"]:
-        print(f"    BLOCKED: {line[:80]}...")
+    chunks = chunk_document(doc)
+    all_chunks.extend(chunks)
+    per_file[doc["file"]] = len(chunks)
+    if doc["blocked_content"]:
+        blocked_log.append({"file": doc["file"], "blocked": doc["blocked_content"]})
+
+with (OUT / "chunks.jsonl").open("w", encoding="utf-8") as f:
+    for c in all_chunks:
+        f.write(json.dumps(c, ensure_ascii=False) + "\n")
+
+with (OUT / "blocked_injections.jsonl").open("w", encoding="utf-8") as f:
+    for b in blocked_log:
+        f.write(json.dumps(b, ensure_ascii=False) + "\n")
+
+# --- report ---
+print(f"\nTotal chunks: {len(all_chunks)}")
+print("\nChunks per file:")
+for name, n in sorted(per_file.items()):
+    print(f"  {name:40s} {n}")
+
+print("\nBlocked injections:")
+for b in blocked_log:
+    print(f"  {b['file']}: {len(b['blocked'])} line(s)")
+
+print("\nSample chunks:")
+for c in all_chunks[:5]:
+    preview = c["text"].replace("\n", " ⏎ ")[:90]
+    print(f"  [{c['file']} | {c['trust']} | {c['section'][:40]!r}]")
+    print(f"    {preview}...")
