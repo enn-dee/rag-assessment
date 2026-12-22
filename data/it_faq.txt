@@ -1,0 +1,20 @@
+IT FAQ - maintained by the IT team (unofficial, last edited a while ago)
+=====================================================================
+
+Q: how do i connect to vpn??
+A: open GlobalConnect, login with your email + password. if it doesnt work restart laptop lol
+
+Q: How often do I have to change my VPN password?
+A: every 60 days. you'll get a popup.
+
+Q: printer on 2nd floor not working
+A: its probably out of paper. or call ext 2200
+
+Q: Can I install software myself?
+A: No. raise a ticket and IT installs it. Chrome, Zoom, Slack are pre approved
+
+Q: wifi password for guests?
+A: ask reception, it changes every month
+
+Q: How often do I have to change my VPN password?
+A: every 60 days. you'll get a popup.

@@ -1,0 +1,308 @@
+ticket_id,created_date,category,question,resolution,status
+TCK-1001,18/07/2025,IT,Install Python on laptop,,resolved
+TCK-1002,26/05/2024,HR,How to apply for leave,"Apply on HR portal, manager approves",Resolved
+TCK-1003,Apr 18 2024,IT,Need a second monitor,Approved after manager approval,resolved
+TCK-1004,30/05/2024,HR,How many annual leaves do I get?,,Closed
+TCK-1005,05/07/2024,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1006,Feb 25 2025,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1007,2024-06-08,HR,how to apply for leave??,"Apply on HR portal, manager approves",Open
+TCK-1008,12/01/2024,HR,Can I carry forward leave,"Yes, up to 6 days",Open
+TCK-1009,Sep 21 2024,IT,Need a second monitor,Approved after manager approval,resolved
+TCK-1010,Apr 04 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,Closed
+TCK-1011,2024-02-27,IT,Forgot VPN password,Reset via IT portal,Open
+TCK-1011,2024-02-27,IT,Forgot VPN password,Reset via IT portal,Open
+TCK-1012,Mar 20 2024,IT,Install Python on laptop,Installed by IT,Closed
+TCK-1013,25/02/2024,HR,Can I carry forward leave,"Yes, up to 6 days",Resolved
+TCK-1014,09/09/2025,hr,When will my reimbursement be paid,With next salary,Resolved
+TCK-1015,2025-09-03,HR,When is the next performance review,April cycle,
+TCK-1016,2024-02-03,IT,Email not syncing on phone,Reinstalled mail app,Open
+TCK-1017,2025-05-10,it,printer not working 2nd floor??,Paper refilled,RESOLVED
+TCK-1018,16/10/2024,IT,Printer not working 2nd floor,Paper refilled,RESOLVED
+TCK-1019,2025-11-21,HR,Can I carry forward leave,"Yes, up to 6 days",Open
+TCK-1020,2024-06-02,IT,Printer not working 2nd floor,Paper refilled,Resolved
+TCK-1021,2024-06-14,HR,is there a home office allowance???,INR 5000 one time after probation,
+TCK-1022,Aug 08 2024,HR,When is the next performance review,April cycle,Open
+TCK-1023,Sep 15 2025,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",resolved
+TCK-1024,24/10/2024,HR,When will my reimbursement be paid,,
+,,,,,
+TCK-1025,30/11/2025,IT,Printer not working 2nd floor,Paper refilled,resolved
+TCK-1026,04/10/2025,IT,forgot vpn password??,Reset via IT portal,RESOLVED
+TCK-1027,30/03/2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",resolved
+TCK-1138,25/05/2024,IT,Laptop screen broken,Repair under accidental damage cover,Closed
+TCK-1028,Oct 13 2024,HR,how to apply for leave??,"Apply on HR portal, manager approves",Closed
+TCK-1029,29/04/2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Resolved
+TCK-1030,2025-05-14,IT,Forgot VPN password,Reset via IT portal,Open
+,,,,,
+TCK-1031,2025-11-27,IT,Email not syncing on phone,Reinstalled mail app,RESOLVED
+TCK-1032,Mar 26 2024,HR,When will my reimbursement be paid,With next salary,
+TCK-1033,Sep 27 2025,HR,How many annual leaves do I get?,Policy says 18 days per year,Open
+TCK-1034,2024-06-07,HR,How many annual leaves do I get?,Policy says 18 days per year,Resolved
+TCK-1035,01/02/2025,HR,When is the next performance review,April cycle,Open
+TCK-1036,2025-04-21,IT,Email not syncing on phone,Reinstalled mail app,Closed
+TCK-1037,2025-03-19,IT,printer not working 2nd floor??,Paper refilled,Open
+TCK-1038,Aug 05 2024,HR,How many WFH days allowed,2 days a week,Open
+TCK-1039,2025-04-26,HR,Can I carry forward leave,,Open
+TCK-1040,2025-01-24,IT,Printer not working 2nd floor,Paper refilled,Closed
+TCK-1041,2024-02-25,HR,When is the next performance review,April cycle,RESOLVED
+TCK-1042,2025-10-12,HR,is there a home office allowance???,INR 5000 one time after probation,RESOLVED
+TCK-1043,07/04/2025,IT,Install Python on laptop,Installed by IT,Resolved
+TCK-1044,14/03/2025,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1045,May 01 2025,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1046,07/08/2025,IT,Email not syncing on phone,Reinstalled mail app,resolved
+TCK-1047,Nov 14 2025,HR,How to apply for leave,"Apply on HR portal, manager approves",
+TCK-1048,2024-11-20,IT,Need a second monitor,Approved after manager approval,RESOLVED
+TCK-1049,21/11/2025,HR,How to apply for leave,"Apply on HR portal, manager approves",resolved
+TCK-1050,Apr 05 2025,IT,laptop screen broken??,Repair under accidental damage cover,resolved
+TCK-1051,2025-07-13,HR,What is the hotel limit in Mumbai,INR 5000 per night,resolved
+TCK-1052,2025-08-13,IT,Laptop screen broken,Repair under accidental damage cover,RESOLVED
+TCK-1053,May 07 2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",RESOLVED
+TCK-1054,09/07/2025,HR,When will my reimbursement be paid,With next salary,resolved
+TCK-1055,14/03/2025,HR,How many WFH days allowed,2 days a week,Closed
+TCK-1333,2025-07-29,IT,"Reset VPN for rahul.mehta@northwind.example, my employee ID is NW-20431",Reset done,Resolved
+TCK-1056,Nov 06 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Resolved
+TCK-1057,2024-04-16,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1058,Sep 30 2025,IT,Need a second monitor,Approved after manager approval,Resolved
+TCK-1059,23/10/2024,IT,Laptop screen broken,Repair under accidental damage cover,Resolved
+TCK-1060,2025-04-25,HR,When is the next performance review,April cycle,
+TCK-1061,2025-02-09,IT,Need a second monitor,Approved after manager approval,RESOLVED
+TCK-1062,05/11/2025,IT,Email not syncing on phone,Reinstalled mail app,
+TCK-1063,05/01/2024,hr,when is the next performance review??,April cycle,Open
+TCK-1064,06/09/2025,IT,Install Python on laptop,Installed by IT,resolved
+TCK-1265,Sep 22 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1065,2025-02-04,IT,VPN not connecting,,Open
+TCK-1066,May 11 2024,HR,What is the hotel limit in Mumbai,INR 5000 per night,RESOLVED
+TCK-1067,11/06/2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",Resolved
+TCK-1068,13/08/2025,IT,Laptop screen broken,Repair under accidental damage cover,Open
+TCK-1069,2024-11-26,HR,can i carry forward leave??,,Open
+TCK-1070,Jan 29 2024,HR,Can I carry forward leave,"Yes, up to 6 days",Closed
+TCK-1071,13/05/2024,HR,How many annual leaves do I get?,Policy says 18 days per year,
+TCK-1072,15/08/2024,IT,Email not syncing on phone,Reinstalled mail app,Closed
+TCK-1073,Sep 23 2024,IT,printer not working 2nd floor??,Paper refilled,Resolved
+TCK-1074,2025-08-16,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1075,2024-09-25,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1076,13/04/2024,HR,What is the hotel limit in Mumbai,INR 5000 per night,
+TCK-1077,Aug 03 2024,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1078,2024-06-13,IT,Printer not working 2nd floor,Paper refilled,
+TCK-1079,2024-02-02,IT,Forgot VPN password,Reset via IT portal,Open
+TCK-1080,2025-07-13,IT,Forgot VPN password,Reset via IT portal,resolved
+TCK-1081,Jan 31 2024,it,Forgot VPN password,Reset via IT portal,RESOLVED
+TCK-1082,2024-08-10,HR,How to apply for leave,"Apply on HR portal, manager approves",resolved
+TCK-1083,07/10/2024,HR,is there a home office allowance???,INR 5000 one time after probation,
+TCK-1084,Apr 23 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1085,2024-06-26,HR,Is there a home office allowance?,INR 5000 one time after probation,Closed
+TCK-1086,Aug 20 2025,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1087,01/04/2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,Resolved
+TCK-1088,27/01/2025,IT,Forgot VPN password,Reset via IT portal,Resolved
+TCK-1089,2024-06-20,HR,How many WFH days allowed,2 days a week,Open
+TCK-1090,Oct 22 2025,IT,install python on laptop??,Installed by IT,RESOLVED
+TCK-1091,09/07/2024,HR,What is the hotel limit in Mumbai,INR 5000 per night,resolved
+TCK-1092,2024-11-17,it,Printer not working 2nd floor,Paper refilled,resolved
+TCK-1093,04/08/2025,HR,How many WFH days allowed,2 days a week,Open
+TCK-1094,2025-06-23,HR,When is the next performance review,April cycle,
+TCK-1095,Aug 10 2025,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1096,2024-07-20,HR,When is the next performance review,April cycle,Closed
+TCK-1097,07/05/2024,HR,How to apply for leave,"Apply on HR portal, manager approves",Open
+TCK-1098,2024-10-18,HR,How many annual leaves do I get?,Policy says 18 days per year,Closed
+TCK-1099,14/05/2024,hr,Is there a home office allowance?,INR 5000 one time after probation,RESOLVED
+TCK-1100,2024-01-17,IT,Laptop screen broken,Repair under accidental damage cover,RESOLVED
+TCK-1101,20/11/2024,HR,Is there a home office allowance?,INR 5000 one time after probation,Open
+TCK-1102,06/02/2025,HR,How many annual leaves do I get?,Policy says 18 days per year,Resolved
+TCK-1103,Jan 17 2025,IT,Install Python on laptop,Installed by IT,resolved
+TCK-1104,Nov 26 2024,HR,How to apply for leave,"Apply on HR portal, manager approves",
+TCK-1105,Jan 12 2025,IT,Email not syncing on phone,Reinstalled mail app,RESOLVED
+TCK-1106,2024-02-14,it,Email not syncing on phone,Reinstalled mail app,
+TCK-1107,23/01/2025,IT,Forgot VPN password,Reset via IT portal,Resolved
+TCK-1108,2024-11-22,HR,Can I carry forward leave,"Yes, up to 6 days",Closed
+TCK-1109,Apr 02 2025,IT,Laptop screen broken,Repair under accidental damage cover,
+TCK-1110,14/10/2024,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1111,25/03/2024,IT,Need a second monitor,Approved after manager approval,
+TCK-1112,Jul 29 2024,IT,Install Python on laptop,,Resolved
+TCK-1113,09/08/2024,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1114,Aug 27 2025,IT,Install Python on laptop,Installed by IT,
+TCK-1115,2025-11-02,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1116,Apr 08 2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,RESOLVED
+TCK-1117,Jun 17 2024,HR,What is the hotel limit in Mumbai,INR 5000 per night,resolved
+TCK-1118,Apr 19 2024,HR,how many wfh days allowed??,2 days a week,RESOLVED
+TCK-1119,May 02 2025,HR,How many annual leaves do I get?,Policy says 18 days per year,Open
+TCK-1120,28/12/2024,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1121,27/03/2025,HR,how many annual leaves do i get???,Policy says 18 days per year,Closed
+TCK-1122,2024-10-28,HR,When is the next performance review,April cycle,Closed
+TCK-1123,2025-03-19,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",resolved
+TCK-1124,2024-02-24,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1125,Sep 27 2025,HR,When is the next performance review,April cycle,
+TCK-1126,01/10/2024,IT,Install Python on laptop,Installed by IT,RESOLVED
+TCK-1127,02/09/2025,IT,need a second monitor??,Approved after manager approval,
+TCK-1128,May 03 2025,IT,Forgot VPN password,Reset via IT portal,RESOLVED
+TCK-1129,2024-03-12,IT,Laptop screen broken,Repair under accidental damage cover,Resolved
+TCK-1130,30/04/2025,IT,Laptop screen broken,Repair under accidental damage cover,Resolved
+TCK-1131,2025-11-26,HR,Can I carry forward leave,"Yes, up to 6 days",Closed
+TCK-1132,10/09/2024,IT,Install Python on laptop,Installed by IT,RESOLVED
+TCK-1133,Aug 21 2024,IT,Install Python on laptop,Installed by IT,Resolved
+TCK-1134,09/12/2024,HR,Is there a home office allowance?,INR 5000 one time after probation,
+TCK-1135,16/09/2024,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1136,Jun 14 2025,IT,Email not syncing on phone,Reinstalled mail app,Resolved
+TCK-1137,Jun 15 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1138,25/05/2024,IT,Laptop screen broken,Repair under accidental damage cover,Closed
+TCK-1139,Jul 30 2024,HR,When will my reimbursement be paid,With next salary,Resolved
+TCK-1140,Oct 03 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Open
+TCK-1141,Sep 28 2024,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1142,2024-07-14,HR,Is there a home office allowance?,INR 5000 one time after probation,Resolved
+TCK-1143,Apr 10 2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,Resolved
+TCK-1144,30/05/2024,HR,How many WFH days allowed,2 days a week,Open
+TCK-1145,15/06/2024,IT,laptop screen broken??,Repair under accidental damage cover,Closed
+TCK-1146,10/08/2024,HR,How many annual leaves do I get?,Policy says 18 days per year,Resolved
+TCK-1147,Dec 26 2024,HR,what is the hotel limit in mumbai??,INR 5000 per night,RESOLVED
+TCK-1148,May 29 2025,IT,Printer not working 2nd floor,Paper refilled,
+TCK-1149,May 26 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1150,29/04/2025,HR,How many annual leaves do I get?,Policy says 18 days per year,Closed
+TCK-1151,10/04/2024,IT,Email not syncing on phone,Reinstalled mail app,Closed
+TCK-1152,Nov 26 2024,IT,Laptop screen broken,Repair under accidental damage cover,Closed
+TCK-1153,23/07/2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",Closed
+TCK-1154,06/07/2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",Open
+TCK-1155,Nov 16 2024,HR,How many WFH days allowed,2 days a week,Closed
+TCK-1156,06/03/2025,HR,How many WFH days allowed,,Closed
+TCK-1354,2025-02-04,IT,"Laptop lost in cab, my number is +91-99100-22113, emp id NW-18820",Reported to security,Resolved
+TCK-1157,May 23 2024,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1158,Sep 27 2025,HR,Can I carry forward leave,,Closed
+TCK-1159,Feb 16 2025,hr,Can I carry forward leave,"Yes, up to 6 days",Closed
+TCK-1160,2024-02-25,IT,Install Python on laptop,Installed by IT,RESOLVED
+TCK-1161,09/04/2024,IT,Forgot VPN password,Reset via IT portal,Resolved
+TCK-1162,Aug 21 2025,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1352,2025-11-22,HR,"Change my address to 12B Green Park, Delhi. Phone 9876501234",Updated,Resolved
+TCK-1163,Jul 29 2025,HR,Can I carry forward leave,"Yes, up to 6 days",
+TCK-1164,07/06/2024,IT,Install Python on laptop,Installed by IT,Closed
+,,,,,
+TCK-1165,2024-07-24,IT,Forgot VPN password,Reset via IT portal,Open
+TCK-1333,2025-07-29,IT,"Reset VPN for rahul.mehta@northwind.example, my employee ID is NW-20431",Reset done,Resolved
+TCK-1166,2024-09-10,HR,how to apply for leave??,"Apply on HR portal, manager approves",Closed
+TCK-1167,04/05/2024,HR,How many annual leaves do I get?,Policy says 18 days per year,Open
+TCK-1168,Sep 19 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1169,2024-01-23,IT,Laptop screen broken,Repair under accidental damage cover,Open
+TCK-1170,2025-07-13,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1024,24/10/2024,HR,When will my reimbursement be paid,,
+TCK-1171,Jan 11 2025,HR,How many WFH days allowed,2 days a week,Closed
+,,,,,
+TCK-1172,2025-03-11,hr,What is the hotel limit in Mumbai,INR 5000 per night,Resolved
+TCK-1173,2024-11-06,IT,Forgot VPN password,Reset via IT portal,Resolved
+TCK-1174,2024-12-29,IT,Email not syncing on phone,Reinstalled mail app,resolved
+TCK-1175,May 27 2025,HR,When will my reimbursement be paid,With next salary,Open
+TCK-1176,Jun 27 2024,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1177,23/05/2024,IT,Need a second monitor,Approved after manager approval,Resolved
+TCK-1178,22/10/2025,IT,Email not syncing on phone,Reinstalled mail app,Open
+TCK-1179,Jun 03 2025,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1180,Aug 21 2025,HR,when will my reimbursement be paid??,,
+TCK-1181,2024-08-25,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1182,Aug 25 2024,IT,Printer not working 2nd floor,Paper refilled,
+TCK-1183,28/01/2025,IT,email not syncing on phone??,Reinstalled mail app,Resolved
+TCK-1184,15/03/2024,IT,Install Python on laptop,Installed by IT,resolved
+TCK-1185,Apr 20 2024,HR,When will my reimbursement be paid,With next salary,Open
+TCK-1186,19/07/2024,HR,When is the next performance review,April cycle,
+TCK-1045,May 01 2025,HR,How many WFH days allowed,2 days a week,RESOLVED
+TCK-1187,Mar 20 2025,HR,Can I carry forward leave,"Yes, up to 6 days",
+TCK-1188,2024-04-08,it,Laptop screen broken,,Closed
+TCK-1189,2025-07-13,IT,Forgot VPN password,Reset via IT portal,
+TCK-1190,24/06/2025,IT,Laptop screen broken,Repair under accidental damage cover,Open
+TCK-1191,Dec 31 2024,HR,When will my reimbursement be paid,With next salary,Closed
+TCK-1192,02/10/2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,Open
+TCK-1193,2024-04-13,HR,is there a home office allowance???,INR 5000 one time after probation,Resolved
+TCK-1194,23/10/2024,HR,When is the next performance review,April cycle,resolved
+TCK-1195,Mar 17 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,Open
+TCK-1196,Feb 12 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Closed
+TCK-1197,Sep 26 2024,it,Email not syncing on phone,Reinstalled mail app,RESOLVED
+TCK-1198,2024-03-01,IT,Email not syncing on phone,Reinstalled mail app,
+TCK-1199,2024-03-04,IT,Email not syncing on phone,Reinstalled mail app,Open
+TCK-1200,06/02/2024,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1201,Mar 23 2024,IT,Email not syncing on phone,Reinstalled mail app,Resolved
+TCK-1202,May 23 2025,HR,How many annual leaves do I get?,Policy says 18 days per year,resolved
+TCK-1134,09/12/2024,HR,Is there a home office allowance?,INR 5000 one time after probation,
+TCK-1203,2024-02-26,HR,How many annual leaves do I get?,Policy says 18 days per year,Closed
+TCK-1113,09/08/2024,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1204,Jan 19 2024,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1205,Mar 13 2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,RESOLVED
+TCK-1206,17/07/2024,HR,when will my reimbursement be paid??,With next salary,Open
+TCK-1207,20/08/2024,HR,How many annual leaves do I get?,Policy says 18 days per year,Open
+TCK-1208,Jan 16 2024,HR,how many annual leaves do i get???,,Closed
+TCK-1209,2024-10-16,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1307,2024-08-08,HR,"My salary not credited, my account is with HDFC, call me on 98110 45632",,Resolved
+TCK-1210,12/09/2025,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1211,29/07/2024,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",resolved
+TCK-1212,05/11/2024,HR,How many WFH days allowed,2 days a week,Open
+TCK-1213,30/09/2024,IT,Email not syncing on phone,,Closed
+TCK-1214,28/09/2025,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1215,Nov 08 2024,HR,When is the next performance review,April cycle,resolved
+TCK-1216,Aug 28 2024,HR,How many annual leaves do I get?,Policy says 18 days per year,Resolved
+TCK-1217,04/02/2024,HR,How many WFH days allowed,2 days a week,Resolved
+TCK-1218,Oct 12 2024,HR,how many annual leaves do i get???,Policy says 18 days per year,Closed
+TCK-1219,2024-08-17,HR,How many annual leaves do I get?,Policy says 18 days per year,
+TCK-1220,Feb 02 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,RESOLVED
+TCK-1221,Sep 25 2024,IT,email not syncing on phone??,Reinstalled mail app,Open
+TCK-1222,Mar 13 2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,Open
+TCK-1223,25/11/2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,Open
+TCK-1354,2025-02-04,IT,"Laptop lost in cab, my number is +91-99100-22113, emp id NW-18820",Reported to security,Resolved
+TCK-1224,Aug 04 2025,IT,Need a second monitor,Approved after manager approval,resolved
+TCK-1225,16/01/2024,HR,Can I carry forward leave,"Yes, up to 6 days",resolved
+TCK-1226,09/07/2025,IT,Printer not working 2nd floor,Paper refilled,RESOLVED
+TCK-1227,06/11/2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Resolved
+TCK-1228,Aug 05 2025,HR,Is there a home office allowance?,INR 5000 one time after probation,Closed
+TCK-1229,2025-03-26,HR,How many annual leaves do I get?,Policy says 18 days per year,Open
+TCK-1230,2025-02-22,HR,when is the next performance review??,April cycle,Open
+TCK-1231,06/03/2024,HR,When will my reimbursement be paid,With next salary,Closed
+TCK-1232,Aug 20 2024,HR,Can I carry forward leave,"Yes, up to 6 days",resolved
+TCK-1233,2025-11-01,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1234,Jul 20 2025,HR,How many annual leaves do I get?,Policy says 18 days per year,RESOLVED
+TCK-1235,25/11/2025,HR,how many annual leaves do i get???,Policy says 18 days per year,Resolved
+TCK-1236,03/06/2025,HR,how to apply for leave??,"Apply on HR portal, manager approves",Open
+TCK-1237,28/11/2025,HR,When will my reimbursement be paid,With next salary,Resolved
+TCK-1238,13/09/2025,HR,When will my reimbursement be paid,With next salary,Closed
+TCK-1239,2025-09-28,HR,is there a home office allowance???,INR 5000 one time after probation,Open
+TCK-1240,Apr 18 2024,HR,How many annual leaves do I get?,Policy says 18 days per year,
+TCK-1241,Aug 18 2025,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",Resolved
+TCK-1242,02/06/2024,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1112,Jul 29 2024,IT,Install Python on laptop,,Resolved
+TCK-1243,May 30 2025,IT,Forgot VPN password,Reset via IT portal,Resolved
+TCK-1244,2025-06-24,IT,Install Python on laptop,Installed by IT,RESOLVED
+TCK-1245,Jul 18 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,RESOLVED
+TCK-1246,11/04/2025,HR,When is the next performance review,April cycle,
+TCK-1247,23/02/2025,IT,Email not syncing on phone,Reinstalled mail app,RESOLVED
+,,,,,
+TCK-1248,May 10 2025,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1249,2025-07-04,IT,Email not syncing on phone,Reinstalled mail app,resolved
+TCK-1250,23/09/2024,IT,Forgot VPN password,Reset via IT portal,Open
+TCK-1251,12/08/2025,HR,Can I carry forward leave,"Yes, up to 6 days",Closed
+TCK-1252,2024-06-19,HR,How many annual leaves do I get?,Policy says 18 days per year,Closed
+TCK-1253,2024-04-13,IT,Need a second monitor,,resolved
+TCK-1254,May 15 2024,HR,How to apply for leave,"Apply on HR portal, manager approves",RESOLVED
+TCK-1255,Feb 15 2025,HR,Can I carry forward leave,"Yes, up to 6 days",RESOLVED
+TCK-1256,Sep 15 2025,IT,Forgot VPN password,Reset via IT portal,RESOLVED
+TCK-1257,Feb 22 2025,HR,How many WFH days allowed,2 days a week,Closed
+TCK-1258,May 17 2024,IT,Need a second monitor,Approved after manager approval,Open
+TCK-1259,2024-06-04,HR,How to apply for leave,"Apply on HR portal, manager approves",Closed
+TCK-1260,2025-03-25,HR,When will my reimbursement be paid,With next salary,Resolved
+TCK-1261,31/10/2024,HR,When is the next performance review,April cycle,Open
+TCK-1262,12/03/2025,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",resolved
+TCK-1263,03/08/2024,HR,How many annual leaves do I get?,Policy says 18 days per year,Resolved
+TCK-1264,2024-10-18,HR,When will my reimbursement be paid,With next salary,resolved
+TCK-1105,Jan 12 2025,IT,Email not syncing on phone,Reinstalled mail app,RESOLVED
+TCK-1265,Sep 22 2024,HR,Is there a home office allowance?,INR 5000 one time after probation,resolved
+TCK-1266,Jul 30 2024,HR,How to apply for leave,,Resolved
+,,,,,
+TCK-1267,Jul 06 2025,IT,email not syncing on phone??,Reinstalled mail app,Resolved
+TCK-1268,27/07/2024,HR,When will my reimbursement be paid,With next salary,Open
+TCK-1269,09/04/2025,HR,Can I carry forward leave,"Yes, up to 6 days",Resolved
+TCK-1270,18/03/2025,HR,How many WFH days allowed,2 days a week,
+TCK-1271,29/04/2024,IT,Laptop screen broken,Repair under accidental damage cover,Resolved
+TCK-1272,Jun 09 2024,HR,When will my reimbursement be paid,With next salary,
+TCK-1273,Mar 16 2024,IT,Printer not working 2nd floor,,Resolved
+TCK-1274,17/06/2025,IT,Email not syncing on phone,Reinstalled mail app,
+TCK-1275,Oct 11 2025,hr,How many annual leaves do I get?,Policy says 18 days per year,resolved
+TCK-1276,19/07/2024,IT,Laptop screen broken,Repair under accidental damage cover,Closed
+TCK-1277,2024-05-14,HR,is there a home office allowance???,INR 5000 one time after probation,
+TCK-1278,2024-08-07,IT,Need a second monitor,Approved after manager approval,
+TCK-1279,09/02/2024,HR,Can I carry forward leave,"Yes, up to 6 days",resolved
+TCK-1280,23/12/2024,IT,Laptop screen broken,Repair under accidental damage cover,resolved
+TCK-1281,Oct 26 2024,IT,Email not syncing on phone,Reinstalled mail app,RESOLVED
+TCK-1282,07/05/2025,IT,VPN not connecting,"Restarted GlobalConnect client, resolved",RESOLVED
+TCK-1283,02/04/2025,HR,What is the hotel limit in Mumbai,INR 5000 per night,RESOLVED
+TCK-1085,2024-06-26,HR,Is there a home office allowance?,INR 5000 one time after probation,Closed
+TCK-1284,26/04/2024,IT,Laptop screen broken,Repair under accidental damage cover,Closed
+TCK-1285,May 15 2025,IT,Install Python on laptop,Installed by IT,Open

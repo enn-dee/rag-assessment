@@ -1,0 +1,7 @@
+pypdf
+python-docx
+pandas
+python-dateutil
+
+pytesseract
+pdf2image
