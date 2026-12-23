@@ -1,18 +1,19 @@
+# Pipeline
 pypdf
 python-docx
 pandas
 python-dateutil
-
 pytesseract
 pdf2image
-
 sentence-transformers
 faiss-cpu
 
-fastembed
-
+# Backend
+fastapi
+uvicorn[standard]
 requests
-
 python-dotenv
+
+# Tests
 pytest
 httpx
