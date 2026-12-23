@@ -12,4 +12,7 @@ faiss-cpu
 fastembed
 
 requests
+
 python-dotenv
+pytest
+httpx
