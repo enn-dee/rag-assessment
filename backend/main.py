@@ -17,6 +17,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.db import (
@@ -40,7 +41,13 @@ init_db()
 ADMIN_KEY = os.environ.get("ADMIN_KEY", "changeme-set-in-env")
 
 app = FastAPI(title="TrustDesk", version="0.1.0")
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # ---------- rate limiting: simple per-IP token bucket ----------
 
 RATE_LIMIT_PER_MINUTE = 30
