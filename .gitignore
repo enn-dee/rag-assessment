@@ -1,2 +1,10 @@
 .env
 venv/
+build/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
