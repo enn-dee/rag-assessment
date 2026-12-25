@@ -4,6 +4,9 @@ An internal AI help desk for Northwind Logistics that answers employee questions
 
 Built for the TrustDesk 12-day assignment (Forward Deployed Engineer, AI Internship — Hack Defense).
 
+## Demo video
+
+[5-minute walkthrough](https://drive.google.com/file/d/1qmYEl9KDEXXRp3_z-fgmuvJGvXaUkUnm/view?usp=sharing)
 ---
 
 ## What it does
