@@ -10,12 +10,14 @@ export default function App() {
         <h1>TrustDesk</h1>
         <nav>
           <button
+            type="button"
             className={page === "chat" ? "active" : ""}
             onClick={() => setPage("chat")}
           >
             Chat
           </button>
           <button
+            type="button"
             className={page === "admin" ? "active" : ""}
             onClick={() => setPage("admin")}
           >
